@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>e-Tutorial Web Programming Kelas_Kelompok</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 10px;
+      background: #fafafa;
+      color: #222;
+    }
+
+    .container {
+      border: 1px solid #ddd;
+      border-radius: 20px;
+      padding: 10px;
+      min-height: 97vh;
+    }
+
+    /* HEADER */
+    .header {
+      background: #193153;
+      color: white;
+      padding: 20px;
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .header h2 {
+      margin: 0;
+      font-size: 22px;
+    }
+
+    .header p {
+      margin: 5px 0 0;
+      color: #dce6f2;
+    }
+
+    /* LAYOUT */
+    .layout {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    /* SIDEBAR */
+    .sidebar {
+      background: #f2f2f2;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 15px;
+      height: fit-content;
+    }
+
+    .menu-title {
+      color: #555;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .menu-item {
+      display: block;
+      width: 100%;
+      text-align: left;
+      padding: 7px 0;
+      border: none;
+      background: none;
+      font-size: 19px;
+      cursor: pointer;
+      color: #222;
+    }
+
+    .menu-item:hover,
+    .menu-item.active {
+      color: #007a35;
+      font-weight: bold;
+    }
+
+    .chapter-list {
+      padding-left: 5px;
+    }
+
+    .chapter {
+      font-size: 17px;
+      font-weight: bold;
+      padding: 6px 0 4px;
+      cursor: pointer;
+    }
+
+    .chapter:hover {
+      color: #007a35;
+    }
+
+    .subchapter {
+      margin-left: 15px;
+      padding: 4px 0 4px 10px;
+      font-size: 16px;
+      cursor: pointer;
+      border-left: 2px solid #333;
+    }
+
+    .subchapter:hover {
+      color: #007a35;
+      border-left-color: #007a35;
+    }
+
+    /* CONTENT */
+    .content {
+      background: #f2f2f2;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 20px;
+      min-height: 550px;
+    }
+
+    .content-label {
+      color: #555;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .content h2 {
+      font-size: 22px;
+      margin: 8px 0;
+    }
+
+    .content h3 {
+      font-size: 19px;
+      color: #007a35;
+      font-weight: normal;
+      margin: 8px 0 20px;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #ddd;
+      margin: 20px 0;
+    }
+
+    /* MATERI */
+    .materi-title {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .materi-text {
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    /* CARD */
+    .card {
+      background: #ffffff;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 15px;
+      margin-bottom: 12px;
+    }
+
+    .card-title {
+      color: #007a35;
+      font-size: 19px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    /* SCRIPT */
+    pre {
+      background: #f7f7f7;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #e0e0e0;
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      font-family: Consolas, monospace;
+      font-size: 15px;
+      margin: 5px 0;
+      line-height: 1.5;
+    }
+
+    /* HASIL */
+    .hasil {
+      font-size: 24px;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    /* BUTTON */
+    button {
+      cursor: pointer;
+    }
+
+    .btn {
+      padding: 8px 15px;
+      border: none;
+      border-radius: 6px;
+      background: #193153;
+      color: white;
+      margin-top: 8px;
+      font-size: 15px;
+    }
+
+    .btn:hover {
+      background: #007a35;
+    }
+
+    /* PROFILE */
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 6px 0 12px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    /* RESPONSIVE */
+    @media screen and (max-width: 750px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+      .header h2 {
+        font-size: 18px;
+      }
+      .materi-text {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- HEADER -->
+    <div class="header">
+      <div style="font-size:32px;">💻</div>
+      <div>
+        <h2>e-Tutorial Web Programming</h2>
+        <p>Learning portal Kelas_Kelompok</p>
+        <p>NamaMhs1, NamaMhs2, NamaMhs3</p>
+      </div>
+    </div>
+
+    <!-- LAYOUT -->
+    <div class="layout">
+      <!-- SIDEBAR -->
+      <div class="sidebar">
+        <div class="menu-title">MENU</div>
+        <button class="menu-item" onclick="dashboard()">Dashboard</button>
+        <button class="menu-item" onclick="profile()">Profile</button>
+        <button class="menu-item active" onclick="toggleMateri()">Materi ▼</button>
+        <div id="daftarBab" class="chapter-list"></div>
+        <button class="menu-item" onclick="video()">Video</button>
+        <button class="menu-item" onclick="download()">Download</button>
+      </div>
+
+      <!-- CONTENT -->
+      <div class="content" id="app">
+        <!-- CONTENT DIISI JAVASCRIPT -->
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* =========================
+       DATA MATERI
+    ========================= */
+    const dataBab = [
+      {
+        bab: "Bab 1 Pengenalan Web",
+        sub: [
+          "1.1 Pengenalan Web",
+          "1.2 Cara Kerja Web",
+          "1.3 Web Browser"
+        ]
+      },
+      {
+        bab: "Bab 2 HTML Dasar",
+        sub: [
+          "2.1 Struktur HTML",
+          "2.2 Heading dan Paragraph",
+          "2.3 Text Formatting"
+        ]
+      },
+      {
+        bab: "Bab 3 HTML Link dan Image",
+        sub: [
+          "3.1 Hyperlink",
+          "3.2 Image",
+          "3.3 Membuat Navigasi"
+        ]
+      },
+      {
+        bab: "Bab 4 HTML Table",
+        sub: [
+          "4.1 Pengenalan Tabel",
+          "4.2 Baris dan Kolom",
+          "4.3 Membuat Tabel Data"
+        ]
+      },
+      {
+        bab: "Bab 5 HTML Form",
+        sub: [
+          "5.1 Pengenalan Form",
+          "5.2 Input Data",
+          "5.3 Membuat Form Mahasiswa"
+        ]
+      },
+      {
+        bab: "Bab 6 CSS Dasar",
+        sub: [
+          "6.1 Pengenalan CSS",
+          "6.2 Inline CSS",
+          "6.3 Internal dan External CSS"
+        ]
+      },
+      {
+        bab: "Bab 7 CSS Layout",
+        sub: [
+          "7.1 Margin dan Padding",
+          "7.2 Box Model",
+          "7.3 Flexbox"
+        ]
+      },
+      {
+        bab: "Bab 8 JavaScript Dasar",
+        sub: [
+          "8.1 Pengenalan JavaScript",
+          "8.2 Variabel",
+          "8.3 Function"
+        ]
+      },
+      {
+        bab: "Bab 9 DOM dan Event",
+        sub: [
+          "9.1 Pengenalan DOM",
+          "9.2 Event",
+          "9.3 Manipulasi HTML"
+        ]
+      },
+      {
+        bab: "Bab 10 Project Web",
+        sub: [
+          "10.1 Perancangan Website",
+          "10.2 Implementasi Website",
+          "10.3 Evaluasi Website"
+        ]
+      }
+    ];
+
+    /* =========================
+       MENU BAB
+    ========================= */
+    function buatMenuBab() {
+      let html = "";
+      dataBab.forEach((bab, index) => {
+        html += `
+          <div class="chapter" onclick="bukaBab(${index})">
+            Bab ${index + 1}
+          </div>
+        `;
+        bab.sub.forEach((sub, subIndex) => {
+          html += `
+            <div class="subchapter" onclick="bukaSubbab(${index}, ${subIndex})">
+              ${sub}
+            </div>
+          `;
+        });
+      });
+      document.getElementById("daftarBab").innerHTML = html;
+    }
+
+    /* =========================
+       DASHBOARD
+    ========================= */
+    function dashboard() {
+      document.getElementById("app").innerHTML = `
+        <div class="content-label">CONTENT AREA</div>
+        <h2>DASHBOARD</h2>
+        <h3>Selamat Datang di e-Tutorial Web Programming</h3>
+        <hr>
+        <div class="materi-title">Tentang e-Tutorial</div>
+        <div class="materi-text">
+          e-Tutorial Web Programming merupakan media pembelajaran
+          berbasis web yang digunakan untuk mempelajari materi
+          pemrograman web secara bertahap.
+          Materi disusun mulai dari pengenalan HTML, CSS,
+          JavaScript, hingga implementasi project website.
+        </div>
+        <div class="card">
+          <div class="card-title">Daftar Materi</div>
+          <div class="materi-text">
+            Tersedia 10 Bab pembelajaran yang terdiri dari
+            penjelasan materi, contoh script, dan hasil program.
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-title">Petunjuk Pembelajaran</div>
+          <div class="materi-text">
+            1. Pilih menu Materi.<br>
+            2. Pilih Bab yang akan dipelajari.<br>
+            3. Pilih subbab materi.<br>
+            4. Pelajari penjelasan.<br>
+            5. Perhatikan contoh script.<br>
+            6. Amati hasil program.
+          </div>
+        </div>
+      `;
+    }
+
+    /* =========================
+       BUKA BAB
+    ========================= */
+    function bukaBab(index) {
+      let bab = dataBab[index];
+      let html = "";
+      bab.sub.forEach((sub, subIndex) => {
+        html += `
+          <div class="card">
+            <div class="card-title">${sub}</div>
+            <p>Materi ${sub} merupakan bagian dari pembelajaran ${bab.bab}.</p>
+            <button class="btn" onclick="bukaSubbab(${index}, ${subIndex})">
+              Pelajari Materi
+            </button>
+          </div>
+        `;
+      });
+      document.getElementById("app").innerHTML = `
+        <div class="content-label">CONTENT AREA</div>
+        <h2>${bab.bab.toUpperCase()}</h2>
+        <h3>Daftar Subbab</h3>
+        <hr>
+        ${html}
+      `;
+    }
+
+    /* =========================
+       BUKA SUBBAB
+    ========================= */
+    function bukaSubbab(indexBab, indexSub) {
+      let bab = dataBab[indexBab];
+      let sub = bab.sub[indexSub];
+      let penjelasan = `
+        ${sub} merupakan materi pembelajaran dalam
+        pemrograman web. Pada bagian ini mahasiswa
+        mempelajari konsep dasar, fungsi, serta penerapan
+        materi melalui contoh program sederhana.
+      `;
+      let script = `<h1>Hello World</h1>`;
+      let hasil = `<h1>Hello World</h1>`;
+
+      document.getElementById("app").innerHTML = `
+        <div class="content-label">CONTENT AREA</div>
+        <h2>${bab.bab.toUpperCase()}</h2>
+        <h3>${sub}</h3>
+        <hr>
+        <div class="materi-title">Penjelasan Materi</div>
+        <div class="materi-text">${penjelasan}</div>
+        <div class="card">
+          <div class="card-title">Contoh Script</div>
+          <p>HTML digunakan untuk membuat struktur halaman website.</p>
+          <pre>${escapeHTML(script)}</pre>
+        </div>
+        <div class="card">
+          <div class="card-title">Hasil Program</div>
+          <div class="hasil">${hasil}</div>
+        </div>
+      `;
+    }
+
+    /* =========================
+       ESCAPE HTML
+    ========================= */
+    function escapeHTML(text) {
+      return text
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+    }
+
+    /* =========================
+       PROFILE
+    ========================= */
+    function profile() {
+      const saved = JSON.parse(localStorage.getItem("profile") || "{}");
+      document.getElementById("app").innerHTML = `
+        <div class="content-label">CONTENT AREA</div>
+        <h2>PROFILE</h2>
+        <h3>Identitas Mahasiswa</h3>
+        <hr>
+        <div class="card">
+          <div class="card-title">Data Profile</div>
+          <form onsubmit="simpanProfile(event)">
+            <label>Nama Mahasiswa</label>
+            <input type="text" id="nama" value="${saved.nama || ""}" placeholder="Masukkan nama mahasiswa" required>
+            <label>NIM</label>
+            <input type="text" id="nim" value="${saved.nim || ""}" placeholder="Masukkan NIM" required>
+            <label>Kelas</label>
+            <input type="text" id="kelas" value="${saved.kelas || ""}" placeholder="Masukkan kelas" required>
+            <label>Program Studi</label>
+            <input type="text" id="prodi" value="${saved.prodi || ""}" placeholder="Masukkan program studi" required>
+            <button class="btn" type="submit">Simpan Profile</button>
+          </form>
+        </div>
+      `;
+    }
+
+    /* =========================
+       SIMPAN PROFILE
+    ========================= */
+    function simpanProfile(event) {
+      event.preventDefault();
+      let data = {
+        nama: document.getElementById("nama").value,
+        nim: document.getElementById("nim").value,
+        kelas: document.getElementById("kelas").value,
+        prodi: document.getElementById("prodi").value
+      };
+      localStorage.setItem("profile", JSON.stringify(data));
+      alert("Profile berhasil disimpan!");
+    }
+
+    /* =========================
+       VIDEO
+    ========================= */
+    function video() {
+      document.getElementById("app").innerHTML = `
+        <div class="content-label">CONTENT AREA</div>
+        <h2>VIDEO TUTORIAL</h2>
+        <h3>Pembelajaran Web Programming</h3>
+        <hr>
+        <div class="card">
+          <div class="card-title">Video HTML</div>
+          <p>Video pembelajaran pengenalan HTML.</p>
+          <iframe
+            width="100%"
+            height="350"
+            src="https://www.youtube.com/embed/UB1O30fR-EE"
+            allowfullscreen>
+          </iframe>
+        </div>
+      `;
+    }
+
+    /* =========================
+       DOWNLOAD
+    ========================= */
+    function download() {
+      document.getElementById("app").innerHTML = `
+        <div class="content-label">CONTENT AREA</div>
+        <h2>DOWNLOAD MATERI</h2>
+        <h3>File Pembelajaran</h3>
+        <hr>
+        <div class="card">
+          <div class="card-title">Materi HTML</div>
+          <p>Download materi pengenalan HTML.</p>
+          <button class="btn" onclick="downloadMateri()">
+            Download Materi
+          </button>
+        </div>
+      `;
+    }
+
+    /* =========================
+       DOWNLOAD FILE
+    ========================= */
+    function downloadMateri() {
+      let isi = `MATERI WEB PROGRAMMING
+
+HTML
+HTML adalah bahasa markup untuk membuat struktur website.
+
+CSS
+CSS digunakan untuk mengatur tampilan website.
+
+JavaScript
+JavaScript digunakan untuk menambahkan interaksi.`;
+
+      let file = new Blob([isi], { type: "text/plain" });
+      let link = document.createElement("a");
+      link.href = URL.createObjectURL(file);
+      link.download = "Materi_Web_Programming.txt";
+      link.click();
+    }
+
+    /* =========================
+       TOGGLE MATERI
+    ========================= */
+    function toggleMateri() {
+      let menu = document.getElementById("daftarBab");
+      if (menu.style.display === "none") {
+        menu.style.display = "block";
+      } else {
+        menu.style.display = "none";
+      }
+    }
+
+    /* =========================
+       INITIALIZATION
+    ========================= */
+    buatMenuBab();
+    dashboard();
+  </script>
+</body>
+</html>
