@@ -1333,7 +1333,7 @@ function bukaDownload() {
       <div class="materi-text">
         Unduh dokumen lengkap Makalah UTS Pemrograman Web 1 Kelompok 14 (05TPLP025) dalam format Microsoft Word.
       </div>
-      <a href="./public/UTS_05TPLP025_KELOMPOK_14.docx" download="UTS_05TPLP025_KELOMPOK_14.docx" class="btn" style="display:inline-block; text-decoration:none;">
+      <a href="./UTS_05TPLP025_KELOMPOK_14.docx" download="UTS_05TPLP025_KELOMPOK_14.docx" class="btn" style="display:inline-block; text-decoration:none;">
         Download Makalah (.docx)
       </a>
     </div>
