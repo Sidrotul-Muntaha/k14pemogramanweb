@@ -1333,7 +1333,7 @@ function bukaDownload() {
       <div class="materi-text">
         Unduh dokumen lengkap Makalah UTS Pemrograman Web 1 Kelompok 14 (05TPLP025) dalam format Microsoft Word.
       </div>
-      <a href="UTS_05TPLP025_KELOMPOK_14_3.docx" download="UTS_05TPLP025_KELOMPOK_14_3.docx" class="btn" style="display:inline-block; text-decoration:none;">
+      <a href="./public/UTS_05TPLP025_KELOMPOK_14.docx" download="UTS_05TPLP025_KELOMPOK_14.docx" class="btn" style="display:inline-block; text-decoration:none;">
         Download Makalah (.docx)
       </a>
     </div>
@@ -1347,13 +1347,13 @@ function bukaDownload() {
     <div class="card">
       <div class="card-title">Daftar Berkas Proyek UAS</div>
       <div class="materi-text">
-        • K14_TPLP025_UAS.html<br>
-        • K14_TPLP025_UAS_A.html<br>
-        • K14_TPLP025_UAS_B.html<br>
-        • K14_TPLP025_UAS.css<br>
-        • K14_TPLP025_UAS.js<br>
-        • logok14.jpg<br>
-        • UTS_05TPLP025_KELOMPOK_14_3.docx
+- K14_TPLP025_UAS.html<br>
+- K14_TPLP025_UAS_A.html<br>
+- K14_TPLP025_UAS_B.html<br>
+- K14_TPLP025_UAS.css<br>
+- K14_TPLP025_UAS.js<br>
+- logok14.jpg<br>
+- UTS_05TPLP025_KELOMPOK_14.docx
       </div>
     </div>
   `;
