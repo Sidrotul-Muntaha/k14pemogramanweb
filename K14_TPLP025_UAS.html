@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!--
+    Identitas File : K14_TPLP025_UAS.html
+    Penyusun      : Raditya Zuhdi Fernanda (241011401330)
+    Kelas / Kel.  : 05TPLP025 / Kelompok 14 - Universitas Pamulang
+    Konsep        : Multi Page Application (MPA) - Dashboard
+  -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Belajar Cepat Pemrograman Web 1: HTML5, Framework CSS Modern, dan JavaScript Dinamis - 05TPLP025 Kelompok 14</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="K14_TPLP025_UAS.css">
+
+  <!-- JavaScript -->
+  <script src="K14_TPLP025_UAS.js" defer></script>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+      <img src="logok14.jpg" alt="Logo Kelompok 14" class="logo-img">
+
+      <div>
+        <h2>Belajar Cepat Pemrograman Web 1: HTML5, Framework CSS Modern, dan JavaScript Dinamis — 05TPLP025 Kelompok 14</h2>
+
+        <p>Learning portal 05TPLP025 — Kelompok 14</p>
+
+        <p>
+          Raditya Zuhdi Fernanda (241011401330),
+          Muhammad Sidrotul (241011403279),
+          Ryan Maulana Prasetya (241011400977)
+        </p>
+      </div>
+    </div>
+
+    <!-- LAYOUT -->
+    <div class="layout">
+
+      <!-- SIDEBAR -->
+      <div class="sidebar">
+        <div class="menu-title">MENU</div>
+
+        <a href="K14_TPLP025_UAS.html" class="menu-item active">
+          Dashboard
+        </a>
+
+        <a href="K14_TPLP025_UAS_B.html" class="menu-item">
+          Profile
+        </a>
+
+        <button type="button" class="menu-item" onclick="toggleMateri()">
+          Materi&#9660;
+        </button>
+
+        <div id="daftarBab" class="chapter-list"></div>
+
+        <button type="button" class="menu-item" onclick="bukaVideo()">
+          Video
+        </button>
+
+        <button type="button" class="menu-item" onclick="bukaDownload()">
+          Download
+        </button>
+
+        <a href="K14_TPLP025_UAS_A.html" class="menu-item">
+          Halaman Materi
+        </a>
+      </div>
+
+      <!-- CONTENT -->
+      <div class="content" id="app">
+
+        <div class="content-label">CONTENT AREA</div>
+
+        <h2>DASHBOARD</h2>
+        <h3>Selamat Datang di e-Tutorial Web Programming</h3>
+
+        <hr>
+
+        <div class="materi-title">Tentang e-Tutorial</div>
+
+        <div class="materi-text">
+          e-Tutorial Web Programming merupakan media pembelajaran
+          berbasis web yang disusun berdasarkan makalah Kelompok 14
+          kelas 05TPLP025 mengenai HTML5, Framework CSS Modern,
+          dan JavaScript Dinamis.
+        </div>
+
+        <!-- DAFTAR MATERI -->
+        <div class="card">
+          <div class="card-title">Daftar Materi</div>
+
+          <div class="materi-text">
+            Tersedia 7 Bab pembelajaran (Bab I sampai Bab VII)
+            sesuai struktur makalah yang terdiri dari penjelasan
+            materi, contoh script, dan hasil program.
+          </div>
+        </div>
+
+        <!-- PETUNJUK PEMBELAJARAN -->
+        <div class="card">
+          <div class="card-title">Petunjuk Pembelajaran</div>
+
+          <div class="materi-text">
+            1. Pilih menu Materi atau Halaman Materi.<br>
+            2. Pilih Bab yang akan dipelajari.<br>
+            3. Pilih subbab materi.<br>
+            4. Pelajari penjelasan.<br>
+            5. Perhatikan contoh script.<br>
+            6. Amati hasil program.
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      &copy; 2026 Kelompok 14 (05TPLP025)
+      • Teknik Informatika
+      • Universitas Pamulang
+    </div>
+
+  </div>
+</body>
+</html>

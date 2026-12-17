@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!--
+    Identitas File : K14_TPLP025_UAS_A.html
+    Penyusun      : Raditya Zuhdi Fernanda (241011401330)
+    Kelas / Kel.  : 05TPLP025 / Kelompok 14 - Universitas Pamulang
+    Konsep        : Multi Page Application (MPA) - Materi Bab & Subbab
+  -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Materi | Belajar Cepat Pemrograman Web 1 - Kelompok 14</title>
+
+  <!-- Menghubungkan file CSS -->
+  <link rel="stylesheet" href="K14_TPLP025_UAS.css">
+
+  <!-- Menghubungkan file JavaScript -->
+  <script src="K14_TPLP025_UAS.js" defer></script>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+      <img src="logok14.jpg" alt="Logo Kelompok 14" class="logo-img">
+
+      <div>
+        <h2>
+          Belajar Cepat Pemrograman Web 1:
+          HTML5, Framework CSS Modern, dan JavaScript Dinamis
+          — 05TPLP025 Kelompok 14
+        </h2>
+
+        <p>Learning portal 05TPLP025 — Kelompok 14</p>
+
+        <p>
+          Raditya Zuhdi Fernanda (241011401330),
+          Muhammad Sidrotul (241011403279),
+          Ryan Maulana Prasetya (241011400977)
+        </p>
+      </div>
+    </div>
+
+    <!-- LAYOUT -->
+    <div class="layout">
+
+      <!-- SIDEBAR -->
+      <div class="sidebar">
+
+        <div class="menu-title">MENU</div>
+
+        <!-- Navigasi Dashboard -->
+        <a href="K14_TPLP025_UAS.html" class="menu-item">
+          Dashboard
+        </a>
+
+        <!-- Navigasi Profile -->
+        <a href="K14_TPLP025_UAS_B.html" class="menu-item">
+          Profile
+        </a>
+
+        <!-- Navigasi Materi -->
+        <button
+          type="button"
+          class="menu-item active"
+          onclick="toggleMateri()">
+          Materi&#9660;
+        </button>
+
+        <div id="daftarBab" class="chapter-list"></div>
+
+        <!-- Navigasi Video -->
+        <button
+          type="button"
+          class="menu-item"
+          onclick="bukaVideo()">
+          Video
+        </button>
+
+        <!-- Navigasi Download -->
+        <button
+          type="button"
+          class="menu-item"
+          onclick="bukaDownload()">
+          Download
+        </button>
+
+      </div>
+
+      <!-- CONTENT AREA -->
+      <div class="content" id="app">
+
+        <div class="content-label">CONTENT AREA</div>
+
+        <h2>BAB V MANIPULASI FORM DAN VALIDASI</h2>
+
+        <h3>5.1 Menangani Input Form dalam JavaScript</h3>
+
+        <hr>
+
+        <div class="materi-title">Penjelasan Materi</div>
+
+        <div class="materi-text">
+          5.1 Menangani Input Form dalam JavaScript merupakan
+          bagian dari Bab V pada makalah Kelompok 14.
+          Mahasiswa mempelajari pembacaan nilai input,
+          atribut label, serta penanganan event submit
+          menggunakan JavaScript.
+        </div>
+
+        <!-- CONTOH SCRIPT -->
+        <div class="card">
+
+          <div class="card-title">Contoh Script</div>
+
+          <p class="materi-text">
+            Contoh penerapan struktur pada halaman web:
+          </p>
+
+          <pre>&lt;section aria-label="5.1 Menangani Input Form dalam JavaScript"&gt;
+  &lt;p&gt;Topik aktif: 5.1 Menangani Input Form dalam JavaScript&lt;/p&gt;
+&lt;/section&gt;</pre>
+
+        </div>
+
+        <!-- HASIL PROGRAM -->
+        <div class="card">
+
+          <div class="card-title">Hasil Program</div>
+
+          <div class="hasil">
+            Topik aktif: 5.1 Menangani Input Form dalam JavaScript
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      &copy; 2026 Kelompok 14 (05TPLP025)
+      • Teknik Informatika
+      • Universitas Pamulang
+    </div>
+
+  </div>
+
+</body>
+</html>

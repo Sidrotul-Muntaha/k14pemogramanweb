@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!--
+    Identitas File : K14_TPLP025_UAS_B.html
+    Penyusun      : Raditya Zuhdi Fernanda (241011401330)
+    Kelas / Kel.  : 05TPLP025 / Kelompok 14 - Universitas Pamulang
+    Konsep        : Multi Page Application (MPA) - Profile
+  -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Profile | Belajar Cepat Pemrograman Web 1 - Kelompok 14</title>
+
+  <link rel="stylesheet" href="K14_TPLP025_UAS.css">
+  <script src="K14_TPLP025_UAS.js" defer></script>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+      <img src="logok14.jpg" alt="Logo Kelompok 14" class="logo-img">
+
+      <div>
+        <h2>
+          Belajar Cepat Pemrograman Web 1:
+          HTML5, Framework CSS Modern, dan JavaScript Dinamis
+          — 05TPLP025 Kelompok 14
+        </h2>
+
+        <p>Learning portal 05TPLP025 — Kelompok 14</p>
+
+        <p>
+          Raditya Zuhdi Fernanda (241011401330),
+          Muhammad Sidrotul (241011403279),
+          Ryan Maulana Prasetya (241011400977)
+        </p>
+      </div>
+    </div>
+
+    <!-- LAYOUT -->
+    <div class="layout">
+
+      <!-- SIDEBAR -->
+      <div class="sidebar">
+        <div class="menu-title">MENU</div>
+
+        <a href="K14_TPLP025_UAS.html" class="menu-item">
+          Dashboard
+        </a>
+
+        <a href="K14_TPLP025_UAS_B.html" class="menu-item active">
+          Profile
+        </a>
+
+        <a href="K14_TPLP025_UAS_A.html" class="menu-item">
+          Materi&#9660;
+        </a>
+
+        <button type="button" class="menu-item" onclick="bukaVideo()">
+          Video
+        </button>
+
+        <button type="button" class="menu-item" onclick="bukaDownload()">
+          Download
+        </button>
+      </div>
+
+      <!-- CONTENT AREA -->
+      <div class="content" id="app">
+        <div class="content-label">CONTENT AREA</div>
+
+        <h2>PROFILE</h2>
+        <h3>Identitas Mahasiswa</h3>
+
+        <hr>
+
+        <div class="card">
+          <div class="card-title">Data Profile</div>
+
+          <form onsubmit="simpanProfile(event)">
+
+            <label for="nama">Nama Mahasiswa</label>
+            <input
+              type="text"
+              id="nama"
+              value="Raditya Zuhdi Fernanda"
+              placeholder="Masukkan nama mahasiswa"
+            >
+
+            <label for="nim">NIM</label>
+            <input
+              type="text"
+              id="nim"
+              value="241011401330"
+              placeholder="Masukkan NIM"
+            >
+
+            <label for="kelas">Kelas</label>
+            <input
+              type="text"
+              id="kelas"
+              value="05TPLP025"
+              placeholder="Masukkan kelas"
+            >
+
+            <label for="prodi">Program Studi</label>
+            <input
+              type="text"
+              id="prodi"
+              value="Teknik Informatika"
+              placeholder="Masukkan program studi"
+            >
+
+            <button class="btn" type="submit">
+              Simpan Profile
+            </button>
+
+          </form>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      &copy; 2026 Kelompok 14 (05TPLP025)
+      • Teknik Informatika
+      • Universitas Pamulang
+    </div>
+
+  </div>
+</body>
+</html>
