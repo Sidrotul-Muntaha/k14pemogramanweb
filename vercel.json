@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/K14_TPLP025_UAS.html" }
+  ]
+}
