@@ -1,6 +1,8 @@
 /* ==========================================================================
    Identitas File : K14_TPLP025_UAS.js
    Penyusun      : Raditya Zuhdi Fernanda (241011401330)
+                   Muhammad Sidrotul Muntaha (241011403279)
+                   Ryan Maulana prasetya (241011400977)
    Kelas / Kel.  : 05TPLP025 / Kelompok 14 - Universitas Pamulang
    Deskripsi     : Skrip eksternal MPA UAS (Kode & Materi Makalah Kelompok 14)
    ========================================================================== */
@@ -1298,23 +1300,33 @@ function bukaVideo() {
   const app = document.getElementById("app");
   if (!app) return;
 
+  const videoId = "9aKLBcxrrF8";
+  const embedUrl = `https://www.youtube-nocookie.com/embed/${videoId}?rel=0`;
+  const watchUrl = `https://www.youtube.com/watch?v=${videoId}`;
+
   app.innerHTML = `
     <div class="content-label">CONTENT AREA</div>
     <h2>VIDEO PEMBELAJARAN</h2>
     <h3>Belajar Cepat Pemrograman Web 1 — 05TPLP025 Kelompok 14</h3>
     <hr>
     <div class="card">
-      <div class="card-title">Panduan Video Praktikum</div>
+      <div class="card-title">Review Fitur Web Praktikum | K14</div>
       <div class="materi-text">
-        Video praktikum mencakup pengenalan VS Code &amp; Live Server, struktur HTML5, layout responsif Bootstrap 5 &amp; Tailwind CSS, manipulasi DOM &amp; event JavaScript, validasi form, serta proyek mini tiga halaman.
+        Tonton video presentasi dan review fitur portal Kelompok 14 (05TPLP025) langsung di halaman ini atau buka melalui tombol YouTube di bawah.
       </div>
-      <video controls style="width:100%; max-height:380px; border-radius:8px; background:#08101c;">
-        <source src="video_tugas19_kel14.mp4" type="video/mp4">
-        Browser Anda tidak mendukung pemutar video HTML5.
-      </video>
-      <p class="materi-text" style="margin-top:10px; font-size:15px;">
-        Catatan: Letakkan berkas video <code>video_tugas19_kel14.mp4</code> di folder yang sama untuk memutar video lokal secara langsung.
-      </p>
+      <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:8px; background:#08101c; margin:12px 0;">
+        <iframe
+          src="${embedUrl}"
+          title="Review Fitur Web Praktikum | K14"
+          referrerpolicy="strict-origin-when-cross-origin"
+          style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <a href="${watchUrl}" target="_blank" rel="noopener noreferrer" class="btn" style="display:inline-block; text-decoration:none;">
+        Buka di YouTube
+      </a>
     </div>
   `;
 }
